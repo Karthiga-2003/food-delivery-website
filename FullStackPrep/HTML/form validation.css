@@ -1,0 +1,35 @@
+body{
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    height: 200px;
+    display: flex;
+}
+.container{
+     background: palevioletred;
+     padding: 30px;
+     border-radius: 12px;
+     box-shadow: 0 0 15px gray;
+     text-align: center;
+     width: 300px;
+     margin-top: 80px;
+}
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #45a049;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="./forms.css">
+</head>
+<body>
+    <form style=" width: 400px; background-color: palevioletred; padding: 50px; border-radius: 20px; box-shadow: 0 0 20px gray ;margin-top: 120px; margin-left: 500px; text-align: center; color: rgb(51, 87, 171); font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; border: 2px dashed firebrick; ">
+        <label for="">
+           Name: <input required type="text">
+        </label><br><br>
+        <label for="">
+            DOB: <input required type="date">
+        </label><br><br>
+        <label for="">
+            Email: <input required type="email">
+        </label><br><br>
+        <label for="">
+           Age: <input required type="number">
+        </label><br><br>
+        <label for="">
+            Phone: <input required type="tel">
+        </label><br><br>
+        <label for="">
+            Gender: <input type="radio" name="Gender" id="male"> <label for="male">Male</label> 
+                    <input type="radio"  name="Gender" id="female"> <label for="female">Female</label> 
+                    <input type="radio" name="Gender" id="others"> <label for="others">Others</label> 
+        </label><br><br>
+        <label for="">
+            Address: <textarea name="address" id=""></textarea>
+        </label><br><br>
+        <label for="">
+            Password: <input type="password">
+        </label><br><br>
+        <label for="">
+            Skills: <input type="checkbox"> <label for="">Python</label>
+                    <input type="checkbox"> <label for="">Sql</label>
+                    <input type="checkbox"> <label for="">Javascript</label>
+                    <input type="checkbox"> <label for="">Reactjs</label>
+        </label><br><br>
+        <label for="">
+            City: <select name="" id="">
+                <option value="">Bangalore</option>
+                <option value="">Chennai</option>
+                <option value="">Pune</option>
+                <option value="">Hyderabad</option>
+            </select>
+        </label><br><br>
+        <label for="">
+            File: <input type="file">
+        </label><br><br>
+        <button style="padding: 8px; background-color: blueviolet; color: black; border: none; cursor: pointer;" onmouseover="this.style.background='yellow'" onmouseout="this.style.background='blueviolet'">Submit</button>
+        <button style="width: 70px; height: 40px; background-color: tomato; transition:2s; cursor: wait;" onmouseover="this.style.height='150px'" onmouseout="this.style.height='40px'">Restart</button>
+        <button style="width: 70px; height: 40px; background-color: purple; transition:2s; cursor: not-allowed;" onmouseover="this.style.background='pink'" onmouseout="this.style.background='purple'">Delete</button>
+    </form>
+     <!-- HOW SPAN WORKS..!! -->
+    <div align="center" style="padding: 40px; display: flex; flex-direction: row; gap: 40px; margin-left: 320px;">
+        <span style="display: inline-block; background-color: yellow; padding: 10px;">ONE</span>
+    <span style="display: inline-block; background-color: brown; padding: 10px;">TWO</span>
+    <span style="display: inline-block; background-color: rgb(53, 45, 186); padding: 10px;">THREE</span>
+    <span style="display: inline-block; background-color: rgb(165, 42, 99); padding: 10px;">FOUR</span>
+    <span style="display: inline-block; background-color: rgb(67, 209, 136); padding: 10px;">FIVE</span>
+    <span style="display: inline-block; background-color: rgb(39, 71, 86); padding: 10px;">SIX</span>
+    <span style="display: inline-block; background-color: rgb(160, 219, 65); padding: 10px;">SEVEN</span>
+    <span style="display: inline-block; background-color: rgb(202, 68, 214); padding: 10px;">EIGHT</span>
+    </div>
+</body>
+</html>

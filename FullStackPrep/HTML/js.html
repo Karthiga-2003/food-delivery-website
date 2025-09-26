@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script src="./js part1.js"></script> -->
+    <!-- <button onclick="fname()">Click me!</button>
+    <p id="output"></p>
+    <script>
+        function fname()
+        {
+            document.getElementById("output").innerText="Welcome!Karthiga Nagarajan!!";
+        }
+    </script> -->
+
+    <!-- <script>
+  let name = "Karthiga";
+  document.write("Hello, " + name + " 👋");
+  </script> -->
+
+  <!-- <script>
+  let num1 = 10;
+  let num2 = 15;
+  let sum = num1 + num2;
+  alert("The sum is: " + sum);
+</script> -->
+
+<!-- <script>
+  let yourName = prompt("What is your name?");
+  console.log("Hello, " + yourName + "!");
+</script> -->
+
+ <!-- <script>
+  var age=prompt("Enter your Age:")
+  if (age>18)
+ {
+  alert("You are Eligible!!")
+ }
+ else
+ {
+  alert("OOPS....You are not Eligible!!")
+ }
+ </script> -->
+
+ <!-- <button id="btn" onclick="change()">Click Me!</button>
+ <script>
+  function change()
+  {
+    document.getElementById("btn").innerText="SURPRISE..!!";
+  }
+ </script> -->
+ 
+<!-- <h1>Hello User!!</h1>
+<input type="text" id="input" placeholder="Enter Your Name!">
+<button onclick="getvalue()">Submit</button>
+<p id="msg"></p>
+<script>
+  function getvalue()
+  {
+    let name=document.getElementById("input").value;
+    document.getElementById("msg").innerText="Heyy " + name +"!!";
+  }
+</script> -->
+
+<!-- <h1>Hello User!!</h1>
+<input type="email" id="email" placeholder="Enter Your Email!!">
+<button onclick="change()">Submit</button>
+<script>
+  function change()
+  {
+    let mail=document.getElementById("email").value;
+    if (email==="")
+  {
+    alert("Please Enter Your Email to Verify!!")
+  }
+  else
+  {
+    alert("You logged in as " +mail)
+  }
+  }
+</script> -->
+
+<!-- <h1 id="msg">Heyy you!!</h1>
+<button onclick="change()">Click to change color</button>
+<script>
+  function change()
+  {
+    document.getElementById("msg").innerText="Now Color Has Been Changed!!"
+    document.getElementById("msg").style.color="Indigo"
+  }
+</script> -->
+
+<!-- <button onclick="change()">Show/Hide</button>
+<p id="msg" style="display: none;">I was Hidden Then!! Now Shown!!</p>
+<script>
+  function change()
+  {
+    let value=document.getElementById("msg");
+    if (value.style.display === "none")
+  {
+    value.style.display="block";
+  }
+  else
+  {
+    value.style.display="none"
+  }
+  }
+</script> -->
+
+<!-- <textarea onkeyup="change()" id="msg" placeholder="Enter Your Text..!!" rows="4" cols="30"></textarea>
+<p>Characters Used : <span id="count">0</span></p>
+<script>
+  function change()
+  {
+    let text=document.getElementById("msg").value;
+    document.getElementById("count").innerText=text.length
+  }
+</script> -->
+
+
+
+
+<!-- MINI PROJECT -->
+ <!-- <input type="text" id="name" placeholder="Enter Name..!!"> <br><br>
+ <input type="email" id="mail" placeholder="Enter MailID..!!"><br><br>
+ <button onclick="change()">Submit</button>
+ <p id="para"></p>
+ <script>
+  function change()
+  {
+    let myname=document.getElementById("name").value;
+    let mymail=document.getElementById("mail").value;
+    if (myname==="" || mymail==="")
+  {
+    alert("Please fill out the empty field..!!")
+  }
+  else
+  {
+    alert("Your datas were filled..!!")
+    document.getElementById("para").innerText="WELCOME TO DEVELOPING..!!"
+  }
+  }
+ </script> -->
+
+ <!-- 🎯 Project: Mini Calculator -->
+  <!-- <h1>Mini Calculator</h1>
+  <input type="number" id="text1" placeholder="Enter num1"><br><br>
+  <input type="number" id="text2" placeholder="Enter num2"><br><br>
+  <button id="add" onclick="addition()">Add</button>
+  <button id="sub" onclick="subtraction()">Subtract</button>
+  <button id="mul" onclick="multiplication()">Multiply</button>
+  <button id="div" onclick="division()">Divide</button>
+  <p id="result"></p>
+  <script>
+    function addition()
+    {
+      let num1=document.getElementById("text1").value;
+      let num2=document.getElementById("text2").value;
+      let result=Number(num1)+Number(num2);
+      document.getElementById("result").innerText="Result:" +result;
+    }
+    function subtraction()
+    {
+      let num1=document.getElementById("text1").value;
+      let num2=document.getElementById("text2").value;
+      let result=Number(num1)-Number(num2);
+      document.getElementById("result").innerText="Result:" +result;
+    }
+    function multiplication()
+    {
+      let num1=document.getElementById("text1").value;
+      let num2=document.getElementById("text2").value;
+      let result=Number(num1)*Number(num2);
+      document.getElementById("result").innerText="Result:" +result;
+    }
+    function division()
+    {
+      let num1=document.getElementById("text1").value;
+      let num2=document.getElementById("text2").value;
+      if(Number(num2)===0)
+    {
+      alert("This number can't be divide by Zero")
+    }
+    else
+    {
+      let result=Number(num1)/Number(num2);
+      document.getElementById("result").innerText="Result:" +result;
+    }
+    }
+  </script> -->
+
+  <!-- Password Strength Checker -->
+<!-- <h1>Password Strength Checker..!!</h1>
+<input onkeyup="strengthcheck()" type="password" id="pass" placeholder="Enter Password">
+<p id="checker"></p>
+<script>
+function strengthcheck()
+{
+  let password=document.getElementById("pass").value;
+let msg=document.getElementById("checker");
+if(password.length===0)
+{
+  msg.innerText=""
+}
+else if(password.length<5)
+{
+  msg.innerText="Weak Password"
+  msg.style.color="Red"
+}
+else if(password.length<8)
+{
+  msg.innerText="Medium strength"
+  msg.style.color="Orange"
+}
+else
+{
+  msg.innerText="Strong Password"
+  msg.style.color="Green"
+}
+}
+</script> -->
+
+
+<!-- Advanced Password Rules: -->
+<!-- <h2>password Strengther..!!</h2>
+<input type="password" id="pass" placeholder="Enter Password" onkeyup="strengthcheck()">
+<p id="msg"></p>
+<script>
+  function strengthcheck()
+  {
+    let password=document.getElementById("pass").value.trim()
+    let msg=document.getElementById("msg")
+    let hasNumber=/\d/
+    let hasUppercase=/[A-Z]/
+    let hasSpecialCharacter=/[!@#$%^&*<>?|\-_]/
+    if (password.length===0)
+  {
+    msg.innerText=""
+  }
+  else if(password.length<5)
+  {
+    msg.innerText="Weak Password"
+    msg.style.color="Red"
+  }
+  else if(!hasNumber.test(password))
+  {
+    msg.innerText="Add atleast one Number"
+    msg.style.color="Red"
+  }
+  else if(!hasUppercase.test(password))
+  {
+    msg.innerText="Add atleast one Uppercase"
+    msg.style.color="Red"
+  }
+  else if(!hasSpecialCharacter.test(password))
+  {
+    msg.innerText="Add atleast one Special Character"
+    msg.style.color="Red"
+  }
+  else
+  {
+    msg.innerText="Strong Password"
+    msg.style.color="Green"
+  }
+  }
+</script> -->
+
+<!-- Live Character Counter -->
+<!-- <textarea id="text" rows="4" cols="30" placeholder="Start Typing.." onkeyup="charcount()" maxlength="50"></textarea>
+<p id="para">Character:0/50</p>
+<script>
+  function charcount()
+  {
+    let input=document.getElementById("text");
+    let p=document.getElementById("para");
+    let count=input.value.length;
+    if (count>50)
+  {
+    p.innerText="Limit Exceeded:" + count + "/50";
+    p.style.color="Red";
+  }
+  else
+  {
+    p.innerText="Character:" + count + "/50";
+    p.style.color="Green";
+  }
+  }
+</script> -->
+
+<!-- Mini Form Validation -->
+<h2>📝 Registration Form</h2>
+
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+<input type="email" id="email" placeholder="Enter Email"><br><br>
+<input type="password" id="password" placeholder="Enter Password"><br><br>
+
+<button onclick="validateForm()">Submit</button>
+<p id="message"></p>
+<script>
+function validateForm() {
+  let name = document.getElementById("name").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let password = document.getElementById("password").value.trim();
+  let msg = document.getElementById("message");
+
+  // Basic email regex pattern
+  let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+  
+  // Clear old message
+  msg.style.color = "red";
+
+  // Validation checks
+  if (name === "" || email === "" || password === "") {
+    msg.innerText = "❌ Please fill out all fields.";
+  }
+  else if (!emailPattern.test(email)) {
+    msg.innerText = "❌ Invalid email format.";
+  }
+  else if (password.length < 8) {
+    msg.innerText = "❌ Password must be at least 8 characters.";
+  }
+  else {
+    msg.style.color = "green";
+    msg.innerText = "✅ Form submitted successfully!";
+  }
+}
+</script>
+
+
+</body>
+</html>
